@@ -1,0 +1,10 @@
+numpy
+scikit-learn
+joblib
+networkx
+rank-bm25
+fastapi
+uvicorn
+pydantic
+httpx
+pytest

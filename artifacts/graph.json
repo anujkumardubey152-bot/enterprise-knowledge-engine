@@ -1,0 +1,1114 @@
+{
+ "nodes": [
+  {
+   "id": "TEAM-01",
+   "type": "team",
+   "name": "Team Identity"
+  },
+  {
+   "id": "TEAM-02",
+   "type": "team",
+   "name": "Team Payments"
+  },
+  {
+   "id": "TEAM-03",
+   "type": "team",
+   "name": "Team Commerce"
+  },
+  {
+   "id": "TEAM-04",
+   "type": "team",
+   "name": "Team Fulfilment"
+  },
+  {
+   "id": "TEAM-05",
+   "type": "team",
+   "name": "Team Messaging"
+  },
+  {
+   "id": "TEAM-06",
+   "type": "team",
+   "name": "Team Data"
+  },
+  {
+   "id": "SVC-001",
+   "type": "service",
+   "name": "Auth-Service",
+   "tier": 2,
+   "language": "Rust"
+  },
+  {
+   "id": "SVC-002",
+   "type": "service",
+   "name": "Ledger-DB",
+   "tier": 3,
+   "language": "Rust"
+  },
+  {
+   "id": "SVC-003",
+   "type": "service",
+   "name": "Session-Cache",
+   "tier": 1,
+   "language": "Kotlin"
+  },
+  {
+   "id": "SVC-004",
+   "type": "service",
+   "name": "Audit-Service",
+   "tier": 1,
+   "language": "Kotlin"
+  },
+  {
+   "id": "SVC-005",
+   "type": "service",
+   "name": "Profile-Service",
+   "tier": 1,
+   "language": "Kotlin"
+  },
+  {
+   "id": "SVC-006",
+   "type": "service",
+   "name": "Catalog-API",
+   "tier": 3,
+   "language": "Go"
+  },
+  {
+   "id": "SVC-007",
+   "type": "service",
+   "name": "Inventory-Service",
+   "tier": 1,
+   "language": "JavaScript"
+  },
+  {
+   "id": "SVC-008",
+   "type": "service",
+   "name": "Pricing-Service",
+   "tier": 3,
+   "language": "Kotlin"
+  },
+  {
+   "id": "SVC-009",
+   "type": "service",
+   "name": "Promo-Service",
+   "tier": 1,
+   "language": "Rust"
+  },
+  {
+   "id": "SVC-010",
+   "type": "service",
+   "name": "Fraud-Service",
+   "tier": 2,
+   "language": "JavaScript"
+  },
+  {
+   "id": "SVC-011",
+   "type": "service",
+   "name": "Payments-API",
+   "tier": 3,
+   "language": "JavaScript"
+  },
+  {
+   "id": "SVC-012",
+   "type": "service",
+   "name": "Billing-Service",
+   "tier": 1,
+   "language": "JavaScript"
+  },
+  {
+   "id": "SVC-013",
+   "type": "service",
+   "name": "Invoice-Worker",
+   "tier": 1,
+   "language": "JavaScript"
+  },
+  {
+   "id": "SVC-014",
+   "type": "service",
+   "name": "Cart-Service",
+   "tier": 1,
+   "language": "Go"
+  },
+  {
+   "id": "SVC-015",
+   "type": "service",
+   "name": "Orders-Service",
+   "tier": 3,
+   "language": "JavaScript"
+  },
+  {
+   "id": "SVC-016",
+   "type": "service",
+   "name": "Checkout-API",
+   "tier": 2,
+   "language": "Kotlin"
+  },
+  {
+   "id": "SVC-017",
+   "type": "service",
+   "name": "Shipping-Service",
+   "tier": 1,
+   "language": "JavaScript"
+  },
+  {
+   "id": "SVC-018",
+   "type": "service",
+   "name": "Tracking-API",
+   "tier": 2,
+   "language": "Go"
+  },
+  {
+   "id": "SVC-019",
+   "type": "service",
+   "name": "Email-Gateway",
+   "tier": 2,
+   "language": "Python"
+  },
+  {
+   "id": "SVC-020",
+   "type": "service",
+   "name": "SMS-Gateway",
+   "tier": 3,
+   "language": "Go"
+  },
+  {
+   "id": "SVC-021",
+   "type": "service",
+   "name": "Notification-Service",
+   "tier": 2,
+   "language": "Python"
+  },
+  {
+   "id": "SVC-022",
+   "type": "service",
+   "name": "Search-Service",
+   "tier": 2,
+   "language": "JavaScript"
+  },
+  {
+   "id": "SVC-023",
+   "type": "service",
+   "name": "Analytics-Service",
+   "tier": 1,
+   "language": "Python"
+  },
+  {
+   "id": "SVC-024",
+   "type": "service",
+   "name": "Reporting-API",
+   "tier": 1,
+   "language": "Go"
+  },
+  {
+   "id": "INC-001",
+   "type": "incident",
+   "name": "INC-001",
+   "status": "resolved",
+   "severity": "SEV2"
+  },
+  {
+   "id": "INC-003",
+   "type": "incident",
+   "name": "INC-003",
+   "status": "resolved",
+   "severity": "SEV2"
+  },
+  {
+   "id": "INC-004",
+   "type": "incident",
+   "name": "INC-004",
+   "status": "resolved",
+   "severity": "SEV2"
+  },
+  {
+   "id": "INC-005",
+   "type": "incident",
+   "name": "INC-005",
+   "status": "open",
+   "severity": "SEV1"
+  },
+  {
+   "id": "INC-006",
+   "type": "incident",
+   "name": "INC-006",
+   "status": "resolved",
+   "severity": "SEV1"
+  },
+  {
+   "id": "INC-007",
+   "type": "incident",
+   "name": "INC-007",
+   "status": "resolved",
+   "severity": "SEV2"
+  },
+  {
+   "id": "INC-009",
+   "type": "incident",
+   "name": "INC-009",
+   "status": "open",
+   "severity": "SEV3"
+  },
+  {
+   "id": "INC-010",
+   "type": "incident",
+   "name": "INC-010",
+   "status": "resolved",
+   "severity": "SEV2"
+  },
+  {
+   "id": "INC-011",
+   "type": "incident",
+   "name": "INC-011",
+   "status": "open",
+   "severity": "SEV2"
+  },
+  {
+   "id": "INC-012",
+   "type": "incident",
+   "name": "INC-012",
+   "status": "resolved",
+   "severity": "SEV3"
+  },
+  {
+   "id": "INC-013",
+   "type": "incident",
+   "name": "INC-013",
+   "status": "resolved",
+   "severity": "SEV2"
+  },
+  {
+   "id": "INC-014",
+   "type": "incident",
+   "name": "INC-014",
+   "status": "resolved",
+   "severity": "SEV1"
+  },
+  {
+   "id": "INC-015",
+   "type": "incident",
+   "name": "INC-015",
+   "status": "resolved",
+   "severity": "SEV2"
+  },
+  {
+   "id": "INC-016",
+   "type": "incident",
+   "name": "INC-016",
+   "status": "resolved",
+   "severity": "SEV2"
+  },
+  {
+   "id": "INC-017",
+   "type": "incident",
+   "name": "INC-017",
+   "status": "resolved",
+   "severity": "SEV2"
+  },
+  {
+   "id": "INC-018",
+   "type": "incident",
+   "name": "INC-018",
+   "status": "open",
+   "severity": "SEV2"
+  },
+  {
+   "id": "INC-019",
+   "type": "incident",
+   "name": "INC-019",
+   "status": "open",
+   "severity": "SEV3"
+  },
+  {
+   "id": "INC-020",
+   "type": "incident",
+   "name": "INC-020",
+   "status": "resolved",
+   "severity": "SEV2"
+  },
+  {
+   "id": "INC-021",
+   "type": "incident",
+   "name": "INC-021",
+   "status": "resolved",
+   "severity": "SEV2"
+  },
+  {
+   "id": "INC-022",
+   "type": "incident",
+   "name": "INC-022",
+   "status": "resolved",
+   "severity": "SEV2"
+  },
+  {
+   "id": "INC-023",
+   "type": "incident",
+   "name": "INC-023",
+   "status": "open",
+   "severity": "SEV1"
+  },
+  {
+   "id": "INC-024",
+   "type": "incident",
+   "name": "INC-024",
+   "status": "resolved",
+   "severity": "SEV3"
+  },
+  {
+   "id": "INC-025",
+   "type": "incident",
+   "name": "INC-025",
+   "status": "resolved",
+   "severity": "SEV2"
+  },
+  {
+   "id": "INC-026",
+   "type": "incident",
+   "name": "INC-026",
+   "status": "open",
+   "severity": "SEV1"
+  },
+  {
+   "id": "INC-027",
+   "type": "incident",
+   "name": "INC-027",
+   "status": "resolved",
+   "severity": "SEV1"
+  },
+  {
+   "id": "INC-028",
+   "type": "incident",
+   "name": "INC-028",
+   "status": "resolved",
+   "severity": "SEV2"
+  },
+  {
+   "id": "INC-029",
+   "type": "incident",
+   "name": "INC-029",
+   "status": "resolved",
+   "severity": "SEV3"
+  },
+  {
+   "id": "INC-030",
+   "type": "incident",
+   "name": "INC-030",
+   "status": "resolved",
+   "severity": "SEV2"
+  },
+  {
+   "id": "INC-032",
+   "type": "incident",
+   "name": "INC-032",
+   "status": "resolved",
+   "severity": "SEV2"
+  },
+  {
+   "id": "INC-033",
+   "type": "incident",
+   "name": "INC-033",
+   "status": "resolved",
+   "severity": "SEV3"
+  },
+  {
+   "id": "INC-034",
+   "type": "incident",
+   "name": "INC-034",
+   "status": "open",
+   "severity": "SEV2"
+  },
+  {
+   "id": "INC-035",
+   "type": "incident",
+   "name": "INC-035",
+   "status": "open",
+   "severity": "SEV2"
+  },
+  {
+   "id": "INC-036",
+   "type": "incident",
+   "name": "INC-036",
+   "status": "resolved",
+   "severity": "SEV3"
+  }
+ ],
+ "edges": [
+  {
+   "src": "SVC-001",
+   "dst": "TEAM-01",
+   "rel": "OWNED_BY",
+   "doc": "OWN-001",
+   "source": "catalog:services.csv"
+  },
+  {
+   "src": "SVC-002",
+   "dst": "TEAM-02",
+   "rel": "OWNED_BY",
+   "doc": "OWN-002",
+   "source": "catalog:services.csv"
+  },
+  {
+   "src": "SVC-003",
+   "dst": "TEAM-01",
+   "rel": "OWNED_BY",
+   "doc": "OWN-003",
+   "source": "catalog:services.csv"
+  },
+  {
+   "src": "SVC-004",
+   "dst": "TEAM-01",
+   "rel": "OWNED_BY",
+   "doc": "OWN-004",
+   "source": "catalog:services.csv"
+  },
+  {
+   "src": "SVC-005",
+   "dst": "TEAM-01",
+   "rel": "OWNED_BY",
+   "doc": "OWN-005",
+   "source": "catalog:services.csv"
+  },
+  {
+   "src": "SVC-005",
+   "dst": "SVC-002",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-005",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-005",
+   "dst": "SVC-004",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-005",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-006",
+   "dst": "TEAM-03",
+   "rel": "OWNED_BY",
+   "doc": "OWN-006",
+   "source": "catalog:services.csv"
+  },
+  {
+   "src": "SVC-006",
+   "dst": "SVC-001",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-006",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-007",
+   "dst": "TEAM-04",
+   "rel": "OWNED_BY",
+   "doc": "OWN-007",
+   "source": "catalog:services.csv"
+  },
+  {
+   "src": "SVC-007",
+   "dst": "SVC-003",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-007",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-008",
+   "dst": "TEAM-03",
+   "rel": "OWNED_BY",
+   "doc": "OWN-008",
+   "source": "catalog:services.csv"
+  },
+  {
+   "src": "SVC-008",
+   "dst": "SVC-005",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-008",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-009",
+   "dst": "TEAM-03",
+   "rel": "OWNED_BY",
+   "doc": "OWN-009",
+   "source": "catalog:services.csv"
+  },
+  {
+   "src": "SVC-009",
+   "dst": "SVC-001",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-009",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-009",
+   "dst": "SVC-008",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-009",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-010",
+   "dst": "TEAM-02",
+   "rel": "OWNED_BY",
+   "doc": "OWN-010",
+   "source": "catalog:services.csv"
+  },
+  {
+   "src": "SVC-010",
+   "dst": "SVC-002",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-010",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-010",
+   "dst": "SVC-007",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-010",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-010",
+   "dst": "SVC-008",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-010",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-011",
+   "dst": "TEAM-02",
+   "rel": "OWNED_BY",
+   "doc": "OWN-011",
+   "source": "catalog:services.csv"
+  },
+  {
+   "src": "SVC-011",
+   "dst": "SVC-009",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-011",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-011",
+   "dst": "SVC-003",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-011",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-012",
+   "dst": "TEAM-02",
+   "rel": "OWNED_BY",
+   "doc": "OWN-012",
+   "source": "catalog:services.csv"
+  },
+  {
+   "src": "SVC-012",
+   "dst": "SVC-001",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-012",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-012",
+   "dst": "SVC-002",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-012",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-012",
+   "dst": "SVC-010",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-012",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-013",
+   "dst": "TEAM-02",
+   "rel": "OWNED_BY",
+   "doc": "OWN-013",
+   "source": "catalog:services.csv"
+  },
+  {
+   "src": "SVC-013",
+   "dst": "SVC-011",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-013",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-013",
+   "dst": "SVC-012",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-013",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-014",
+   "dst": "TEAM-03",
+   "rel": "OWNED_BY",
+   "doc": "OWN-014",
+   "source": "catalog:services.csv"
+  },
+  {
+   "src": "SVC-014",
+   "dst": "SVC-010",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-014",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-015",
+   "dst": "TEAM-03",
+   "rel": "OWNED_BY",
+   "doc": "OWN-015",
+   "source": "catalog:services.csv"
+  },
+  {
+   "src": "SVC-015",
+   "dst": "SVC-001",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-015",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-015",
+   "dst": "SVC-004",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-015",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-015",
+   "dst": "SVC-014",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-015",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-016",
+   "dst": "TEAM-03",
+   "rel": "OWNED_BY",
+   "doc": "OWN-016",
+   "source": "catalog:services.csv"
+  },
+  {
+   "src": "SVC-016",
+   "dst": "SVC-005",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-016",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-016",
+   "dst": "SVC-007",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-016",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-017",
+   "dst": "TEAM-04",
+   "rel": "OWNED_BY",
+   "doc": "OWN-017",
+   "source": "catalog:services.csv"
+  },
+  {
+   "src": "SVC-017",
+   "dst": "SVC-004",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-017",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-017",
+   "dst": "SVC-010",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-017",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-018",
+   "dst": "TEAM-04",
+   "rel": "OWNED_BY",
+   "doc": "OWN-018",
+   "source": "catalog:services.csv"
+  },
+  {
+   "src": "SVC-018",
+   "dst": "SVC-004",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-018",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-018",
+   "dst": "SVC-006",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-018",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-019",
+   "dst": "TEAM-05",
+   "rel": "OWNED_BY",
+   "doc": "OWN-019",
+   "source": "catalog:services.csv"
+  },
+  {
+   "src": "SVC-019",
+   "dst": "SVC-004",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-019",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-019",
+   "dst": "SVC-012",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-019",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-020",
+   "dst": "TEAM-05",
+   "rel": "OWNED_BY",
+   "doc": "OWN-020",
+   "source": "catalog:services.csv"
+  },
+  {
+   "src": "SVC-020",
+   "dst": "SVC-019",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-020",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-021",
+   "dst": "TEAM-05",
+   "rel": "OWNED_BY",
+   "doc": "OWN-021",
+   "source": "catalog:services.csv"
+  },
+  {
+   "src": "SVC-021",
+   "dst": "SVC-020",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-021",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-021",
+   "dst": "SVC-006",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-021",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-022",
+   "dst": "TEAM-06",
+   "rel": "OWNED_BY",
+   "doc": "OWN-022",
+   "source": "catalog:services.csv"
+  },
+  {
+   "src": "SVC-022",
+   "dst": "SVC-016",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-022",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-022",
+   "dst": "SVC-018",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-022",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-023",
+   "dst": "TEAM-06",
+   "rel": "OWNED_BY",
+   "doc": "OWN-023",
+   "source": "catalog:services.csv"
+  },
+  {
+   "src": "SVC-023",
+   "dst": "SVC-011",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-023",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-023",
+   "dst": "SVC-015",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-023",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-023",
+   "dst": "SVC-019",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-023",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-024",
+   "dst": "TEAM-06",
+   "rel": "OWNED_BY",
+   "doc": "OWN-024",
+   "source": "catalog:services.csv"
+  },
+  {
+   "src": "SVC-024",
+   "dst": "SVC-008",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-024",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-024",
+   "dst": "SVC-010",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-024",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "SVC-024",
+   "dst": "SVC-012",
+   "rel": "DEPENDS_ON",
+   "doc": "SD-024",
+   "source": "catalog:dependencies.csv"
+  },
+  {
+   "src": "INC-001",
+   "dst": "SVC-011",
+   "rel": "AFFECTED",
+   "doc": "INC-001",
+   "source": "extracted:INC-001"
+  },
+  {
+   "src": "INC-003",
+   "dst": "SVC-019",
+   "rel": "AFFECTED",
+   "doc": "INC-003",
+   "source": "extracted:INC-003"
+  },
+  {
+   "src": "INC-004",
+   "dst": "SVC-011",
+   "rel": "AFFECTED",
+   "doc": "INC-004",
+   "source": "extracted:INC-004"
+  },
+  {
+   "src": "INC-005",
+   "dst": "SVC-019",
+   "rel": "AFFECTED",
+   "doc": "INC-005",
+   "source": "extracted:INC-005"
+  },
+  {
+   "src": "INC-006",
+   "dst": "SVC-023",
+   "rel": "AFFECTED",
+   "doc": "INC-006",
+   "source": "extracted:INC-006"
+  },
+  {
+   "src": "INC-007",
+   "dst": "SVC-017",
+   "rel": "AFFECTED",
+   "doc": "INC-007",
+   "source": "extracted:INC-007"
+  },
+  {
+   "src": "INC-009",
+   "dst": "SVC-006",
+   "rel": "AFFECTED",
+   "doc": "INC-009",
+   "source": "extracted:INC-009"
+  },
+  {
+   "src": "INC-010",
+   "dst": "SVC-016",
+   "rel": "AFFECTED",
+   "doc": "INC-010",
+   "source": "extracted:INC-010"
+  },
+  {
+   "src": "INC-011",
+   "dst": "SVC-015",
+   "rel": "AFFECTED",
+   "doc": "INC-011",
+   "source": "extracted:INC-011"
+  },
+  {
+   "src": "INC-012",
+   "dst": "SVC-019",
+   "rel": "AFFECTED",
+   "doc": "INC-012",
+   "source": "extracted:INC-012"
+  },
+  {
+   "src": "INC-013",
+   "dst": "SVC-005",
+   "rel": "AFFECTED",
+   "doc": "INC-013",
+   "source": "extracted:INC-013"
+  },
+  {
+   "src": "INC-014",
+   "dst": "SVC-002",
+   "rel": "AFFECTED",
+   "doc": "INC-014",
+   "source": "extracted:INC-014"
+  },
+  {
+   "src": "INC-015",
+   "dst": "SVC-018",
+   "rel": "AFFECTED",
+   "doc": "INC-015",
+   "source": "extracted:INC-015"
+  },
+  {
+   "src": "INC-016",
+   "dst": "SVC-003",
+   "rel": "AFFECTED",
+   "doc": "INC-016",
+   "source": "extracted:INC-016"
+  },
+  {
+   "src": "INC-017",
+   "dst": "SVC-009",
+   "rel": "AFFECTED",
+   "doc": "INC-017",
+   "source": "extracted:INC-017"
+  },
+  {
+   "src": "INC-018",
+   "dst": "SVC-012",
+   "rel": "AFFECTED",
+   "doc": "INC-018",
+   "source": "extracted:INC-018"
+  },
+  {
+   "src": "INC-019",
+   "dst": "SVC-005",
+   "rel": "AFFECTED",
+   "doc": "INC-019",
+   "source": "extracted:INC-019"
+  },
+  {
+   "src": "INC-020",
+   "dst": "SVC-006",
+   "rel": "AFFECTED",
+   "doc": "INC-020",
+   "source": "extracted:INC-020"
+  },
+  {
+   "src": "INC-021",
+   "dst": "SVC-003",
+   "rel": "AFFECTED",
+   "doc": "INC-021",
+   "source": "extracted:INC-021"
+  },
+  {
+   "src": "INC-022",
+   "dst": "SVC-015",
+   "rel": "AFFECTED",
+   "doc": "INC-022",
+   "source": "extracted:INC-022"
+  },
+  {
+   "src": "INC-023",
+   "dst": "SVC-010",
+   "rel": "AFFECTED",
+   "doc": "INC-023",
+   "source": "extracted:INC-023"
+  },
+  {
+   "src": "INC-024",
+   "dst": "SVC-011",
+   "rel": "AFFECTED",
+   "doc": "INC-024",
+   "source": "extracted:INC-024"
+  },
+  {
+   "src": "INC-025",
+   "dst": "SVC-014",
+   "rel": "AFFECTED",
+   "doc": "INC-025",
+   "source": "extracted:INC-025"
+  },
+  {
+   "src": "INC-026",
+   "dst": "SVC-003",
+   "rel": "AFFECTED",
+   "doc": "INC-026",
+   "source": "extracted:INC-026"
+  },
+  {
+   "src": "INC-027",
+   "dst": "SVC-003",
+   "rel": "AFFECTED",
+   "doc": "INC-027",
+   "source": "extracted:INC-027"
+  },
+  {
+   "src": "INC-028",
+   "dst": "SVC-022",
+   "rel": "AFFECTED",
+   "doc": "INC-028",
+   "source": "extracted:INC-028"
+  },
+  {
+   "src": "INC-029",
+   "dst": "SVC-004",
+   "rel": "AFFECTED",
+   "doc": "INC-029",
+   "source": "extracted:INC-029"
+  },
+  {
+   "src": "INC-030",
+   "dst": "SVC-003",
+   "rel": "AFFECTED",
+   "doc": "INC-030",
+   "source": "extracted:INC-030"
+  },
+  {
+   "src": "INC-032",
+   "dst": "SVC-012",
+   "rel": "AFFECTED",
+   "doc": "INC-032",
+   "source": "extracted:INC-032"
+  },
+  {
+   "src": "INC-033",
+   "dst": "SVC-014",
+   "rel": "AFFECTED",
+   "doc": "INC-033",
+   "source": "extracted:INC-033"
+  },
+  {
+   "src": "INC-034",
+   "dst": "SVC-008",
+   "rel": "AFFECTED",
+   "doc": "INC-034",
+   "source": "extracted:INC-034"
+  },
+  {
+   "src": "INC-035",
+   "dst": "SVC-009",
+   "rel": "AFFECTED",
+   "doc": "INC-035",
+   "source": "extracted:INC-035"
+  },
+  {
+   "src": "INC-036",
+   "dst": "SVC-016",
+   "rel": "AFFECTED",
+   "doc": "INC-036",
+   "source": "extracted:INC-036"
+  }
+ ]
+}
